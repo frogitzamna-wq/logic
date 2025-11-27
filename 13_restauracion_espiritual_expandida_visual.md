@@ -83,7 +83,7 @@ graph LR
     end
     
     subgraph "Convergencia"
-        TEST{|zₙ| < ∞?}
+        TEST{zₙ menor a infinito?}
         RESTAURABLE[✓ RESTAURABLE<br/>En conjunto M]
         DIVERGE[✗ DIVERGENTE<br/>Requiere milagro]
     end
@@ -801,8 +801,8 @@ graph LR
     end
     
     subgraph "Producto Interno"
-        PROD["⟨ψ₁|ψ₂⟩"]
-        CALC[∫ ψ₁*(ω) ψ₂(ω) dω]
+        PROD[Producto ψ₁ ψ₂]
+        CALC[Integral ψ₁ ψ₂]
     end
     
     subgraph "Interpretación"
@@ -1167,8 +1167,8 @@ graph TB
     
     subgraph "Análisis"
         DOM[No Ayudar es<br/>estrategia dominante]
-        NASH[(No Ayudar, No Ayudar)<br/>Equilibrio de Nash<br/>pero subóptimo]
-        OPTIMO[(Ayudar, Ayudar)<br/>Óptimo social<br/>pero inestable]
+        NASH[No Ayudar No Ayudar<br/>Equilibrio de Nash<br/>pero subóptimo]
+        OPTIMO[Ayudar Ayudar<br/>Óptimo social<br/>pero inestable]
     end
     
     subgraph "Aplicación Espiritual"
@@ -1352,7 +1352,7 @@ sequenceDiagram
     participant A as Attention
     participant O as Output
     
-    Note over Q,K,V: Historia espiritual<br/>completa del individuo
+    Note over Q: Historia espiritual<br/>completa del individuo
     
     Q->>K: ¿Qué eventos son relevantes<br/>para estado actual?
     K-->>A: Scores de similitud<br/>softmax(QKᵀ/√d)
@@ -1482,7 +1482,7 @@ graph TB
     end
     
     subgraph "Resultado"
-        SINCRO[|x₁ - x₂| → 0<br/>SINCRONIZACIÓN<br/>de restauraciones]
+        SINCRO[x₁ menos x₂ tiende a 0<br/>SINCRONIZACIÓN<br/>de restauraciones]
         COHERENCIA[Orden emergente<br/>de caos individual]
     end
     
@@ -1591,7 +1591,7 @@ graph TB
     
     INICIO --> PASO1[ω₁ ESPÍRITU:<br/>Reconocimiento<br/>+ Mapeo fractal<br/>del trauma]
     
-    PASO1 --> PASO2[ω₂ MENTE:<br/>Renuncia cuántica<br/>Colapso de |herido⟩<br/>a |liberado⟩]
+    PASO1 --> PASO2[ω₂ MENTE:<br/>Renuncia cuántica<br/>Colapso de herido<br/>a liberado]
     
     PASO2 --> PASO3[ω₃ EMOCIONES:<br/>Reemplazo verdad<br/>Tunelamiento cuántico<br/>atraviesa barreras]
     
