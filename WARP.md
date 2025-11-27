@@ -15,6 +15,54 @@ Sistema matemático-formal para la detección, prevención, contraataque y recup
 - Doble respaldo de contenido
 - Flexibilidad para herramientas de diferentes ecosistemas
 
+## Política de Traducciones (Internacional)
+
+**CRÍTICO**: A partir del 2025-11-27, se establece la siguiente política para traducciones:
+
+### Relación 1:1 Español-Inglés
+- **CADA** archivo `.txt` en español tiene su equivalente `.txt` en `en/` con sufijo en inglés
+- **CADA** archivo `.md` en español tiene su equivalente `.md` en `en/` con sufijo en inglés
+- **Excepciones**: archivos `_visual.md` son internacionales (diagramas Mermaid son agnósticos al idioma)
+
+### Nomenclatura de Archivos Traducidos
+```
+Español (root)                    → Inglés (en/)
+00_indice_general.txt             → 00_general_index.txt
+01_sistema_deteccion.txt          → 01_detection_system.txt
+12_vector_pharmakeia_antidotos.txt → 12_pharmakeia_vector_antidotes.txt
+13_armadura_dios_matematica_pura.txt → 13_armor_of_god_pure_mathematics.txt
+```
+
+### Archivos Visuales (Excepción)
+Los archivos `*_visual.md` con diagramas Mermaid:
+- **NO requieren traducción** (sintaxis Mermaid es universal)
+- Pueden opcionalmente tener versión en inglés con etiquetas traducidas
+- Prioridad: BAJA
+
+### Responsabilidades
+- **Español**: idioma autoritativo y primario
+- **Inglés**: traducción fiel manteniendo numeración de ecuaciones
+- **Otros idiomas**: seguirán mismo patrón (ej: `fr/`, `pt/`, etc.)
+
+### Control de Calidad
+Cada traducción debe mantener:
+1. **Numeración exacta** de ecuaciones (E1, E2, etc.)
+2. **Rigor matemático** idéntico
+3. **Referencias bíblicas** con citas en inglés (KJV/NIV)
+4. **Estructura de secciones** paralela
+
+### Estado Actual (2025-11-27)
+**Completado:**
+- `en/README.md`
+- `en/13_armor_of_god_pure_mathematics.md` (+ .txt)
+- `en/TRANSLATION_STATUS.md`
+- `13_armadura_dios_matematica_pura.md` (espejo español)
+
+**Pendiente:**
+- Todos los demás archivos numerados 00-12
+
+Ver `en/TRANSLATION_STATUS.md` para roadmap completo.
+
 ## Estructura del Proyecto
 
 ```
