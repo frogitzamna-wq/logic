@@ -7,6 +7,35 @@ Sistema matemático-formal para la detección, prevención, contraataque y recup
 ## Fecha de Creación
 2025-11-27
 
+## ⚠️ POLÍTICA CRÍTICA DE EDICIÓN
+
+**ESTRICTAMENTE INCREMENTAL - SIN MODIFICACIONES DESTRUCTIVAS**
+
+🛑 **PROHIBIDO**:
+- Editar archivos existentes sin indicación explícita del usuario
+- Reemplazar contenido existente
+- Borrar ecuaciones o secciones
+- "Mejorar" o "refactorizar" sin solicitud
+- Modificar nombres de variables establecidas
+- Cambiar numeración de ecuaciones existentes
+
+✅ **PERMITIDO ÚNICAMENTE**:
+- Crear nuevos archivos cuando se solicite
+- Agregar nuevas ecuaciones con numeración consecutiva
+- Extender sistemas existentes con nuevos componentes
+- Corregir errores de sintaxis cuando se identifiquen
+- Añadir secciones nuevas al final de documentos
+
+**PRINCIPIO**: Todo el contenido debe ser **estrictamente incremental**. Una vez creado, el contenido es permanente a menos que el usuario solicite explícitamente su modificación.
+
+**JUSTIFICACIÓN**: 
+- Preservar integridad matemática de ecuaciones establecidas
+- Mantener trazabilidad completa del sistema
+- Evitar conflictos con referencias cruzadas
+- Garantizar reproducição de resultados
+
+---
+
 ## Política de Archivos
 
 **IMPORTANTE**: A partir del 2025-11-27, cada archivo `.txt` creado en el sistema tiene automáticamente un archivo espejo `.md` con el mismo contenido. Esta política asegura:
