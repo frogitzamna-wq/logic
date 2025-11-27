@@ -71,6 +71,7 @@ Los archivos `*_visual.md` con diagramas Mermaid:
 ### Responsabilidades
 - **Español**: idioma autoritativo y primario
 - **Inglés**: traducción fiel manteniendo numeración de ecuaciones
+- **Traducción bidireccional**: Si se crea primero en inglés, crear espejo en español
 - **Otros idiomas**: seguirán mismo patrón (ej: `fr/`, `pt/`, etc.)
 
 ### Control de Calidad
