@@ -36,8 +36,8 @@ graph TB
     T --> E27
     T --> E28
     
-    style T fill:#f00,color:#fff
-    style L fill:#0f0,color:#000
+    style T fill:#E53935,color:#fff
+    style L fill:#66BB6A,color:#000
 ```
 
 ---
@@ -79,7 +79,7 @@ graph LR
     T2 -.emerge líder.-> QS
     T3 -.emerge líder.-> QS
     
-    style QS fill:#f00,color:#fff,stroke:#000,stroke-width:4px
+    style QS fill:#E53935,color:#fff,stroke:#000,stroke-width:4px
 ```
 
 ### Métricas de Control
@@ -101,9 +101,9 @@ graph TD
     VULN -->|Alta| DEBIL[Si eliminar qs<br/>→ T desactiva]
     VULN -->|Baja| ROBUSTA[T sobrevive<br/>sin qs]
     
-    style TOTAL fill:#f00,color:#fff
-    style DEBIL fill:#ff0,color:#000
-    style ROBUSTA fill:#f00,color:#fff
+    style TOTAL fill:#E53935,color:#fff
+    style DEBIL fill:#FFD54F,color:#000
+    style ROBUSTA fill:#E53935,color:#fff
 ```
 
 ---
@@ -143,8 +143,8 @@ graph TB
     FUERZA -->|Sí| UNIDO[T FUERTEMENTE<br/>COHESIONADO]
     FUERZA -->|No| FRAGIL[T FRÁGIL<br/>Vulnerable]
     
-    style UNIDO fill:#f00,color:#fff
-    style FRAGIL fill:#ff0,color:#000
+    style UNIDO fill:#E53935,color:#fff
+    style FRAGIL fill:#FFD54F,color:#000
 ```
 
 ### Proceso de Reclutamiento
@@ -214,8 +214,8 @@ graph TB
     
     TARGET --> LISTA[Lista Ordenada<br/>targets por 𝒫 desc]
     
-    style TARGET fill:#f00,color:#fff
-    style IGNORE fill:#0f0,color:#000
+    style TARGET fill:#E53935,color:#fff
+    style IGNORE fill:#66BB6A,color:#000
 ```
 
 ### Lógica de Ataque
@@ -238,8 +238,8 @@ flowchart TD
     MEDIA --> ATAQUE2[Atacar segundo]
     BAJA --> ATAQUE3[Atacar último o ignorar]
     
-    style ALTA fill:#f00,color:#fff
-    style MEDIA fill:#ff0,color:#000
+    style ALTA fill:#E53935,color:#fff
+    style MEDIA fill:#FFD54F,color:#000
 ```
 
 ---
@@ -331,7 +331,7 @@ graph LR
     
     VI --> COLAPSO[Riesgo de<br/>Colapso Social]
     
-    style COLAPSO fill:#f00,color:#fff
+    style COLAPSO fill:#E53935,color:#fff
 ```
 
 ---
@@ -404,8 +404,8 @@ graph TD
     MANTIENE --> VICTORIA[✓ Verdad preservada]
     DUDA --> DERROTA[✗ Verdad erosionada]
     
-    style VICTORIA fill:#0f0,color:#000
-    style DERROTA fill:#f00,color:#fff
+    style VICTORIA fill:#66BB6A,color:#000
+    style DERROTA fill:#E53935,color:#fff
 ```
 
 ---
@@ -437,7 +437,7 @@ graph TB
     B3 --> EVAL
     M3 --> EVAL
     
-    style EVAL fill:#ff0,color:#000
+    style EVAL fill:#FFD54F,color:#000
 ```
 
 ### Sistema de Contramedidas
@@ -462,8 +462,8 @@ graph LR
     RESULT -->|Alta| NEUT[T Neutralizado]
     RESULT -->|Baja| PERSIST[T Persiste]
     
-    style NEUT fill:#0f0,color:#000
-    style PERSIST fill:#f00,color:#fff
+    style NEUT fill:#66BB6A,color:#000
+    style PERSIST fill:#E53935,color:#fff
 ```
 
 ---
@@ -492,7 +492,7 @@ graph TB
     
     FASE --> ESTADO[ESTADO:<br/>CONFLICTO ABIERTO<br/>PELIGRO CRÍTICO]
     
-    style ESTADO fill:#f00,color:#fff,stroke:#000,stroke-width:4px
+    style ESTADO fill:#E53935,color:#fff,stroke:#000,stroke-width:4px
 ```
 
 ---

@@ -92,8 +92,8 @@ graph LR
     TEST -->|Sí| RESTAURABLE
     TEST -->|No| DIVERGE
     
-    style RESTAURABLE fill:#0f0,color:#000
-    style DIVERGE fill:#f00,color:#fff
+    style RESTAURABLE fill:#66BB6A,color:#000
+    style DIVERGE fill:#E53935,color:#fff
 ```
 
 ### Dimensión Fractal del Trauma
@@ -195,9 +195,9 @@ graph TB
     COLAPSO -->|β²| SANANDO[Estado: SANANDO]
     COLAPSO -->|γ²| REST[Estado: RESTAURADO]
     
-    style REST fill:#0f0,color:#000
-    style HERIDO fill:#f00,color:#fff
-    style SANANDO fill:#ff0,color:#000
+    style REST fill:#66BB6A,color:#000
+    style HERIDO fill:#E53935,color:#fff
+    style SANANDO fill:#FFD54F,color:#000
 ```
 
 ### Entrelazamiento Cuántico Comunitario
@@ -317,9 +317,9 @@ graph LR
     S4 -.-> PARA
     BLOQ --> PARA
     
-    style S4 fill:#0f0,color:#000
-    style BLOQ fill:#f00,color:#fff
-    style PARA fill:#ff0,color:#000
+    style S4 fill:#66BB6A,color:#000
+    style BLOQ fill:#E53935,color:#fff
+    style PARA fill:#FFD54F,color:#000
 ```
 
 ---
@@ -362,7 +362,7 @@ graph TB
     DIST --> GEO
     GEO --> OPTIMO
     
-    style OPTIMO fill:#0f0,color:#000
+    style OPTIMO fill:#66BB6A,color:#000
 ```
 
 ### Curvatura del Espacio
@@ -381,8 +381,8 @@ flowchart TD
     PLANA --> EFECTO2[Geodésicas paralelas<br/>Único camino recto]
     NEGATIVA --> EFECTO3[Geodésicas divergen<br/>Fácil perderse/desviar]
     
-    style POSITIVA fill:#0f0,color:#000
-    style NEGATIVA fill:#f00,color:#fff
+    style POSITIVA fill:#66BB6A,color:#000
+    style NEGATIVA fill:#E53935,color:#fff
     style PLANA fill:#ccc,color:#000
 ```
 
@@ -416,8 +416,8 @@ graph LR
     H1 --> LOOP
     H2 --> HUECO
     
-    style ESFERA fill:#0f0,color:#000
-    style MULTI fill:#f00,color:#fff
+    style ESFERA fill:#66BB6A,color:#000
+    style MULTI fill:#E53935,color:#fff
 ```
 
 ### Homotopía de Caminos
@@ -481,7 +481,7 @@ graph TB
     DIR --> V
     V --> FLUJO
     
-    style FLUJO fill:#0f0,color:#000
+    style FLUJO fill:#66BB6A,color:#000
 ```
 
 ### Puntos Críticos
@@ -503,9 +503,9 @@ flowchart TD
     EIGEN -->|Todos λ < 0| MAXIMO[MÁXIMO LOCAL<br/>Punto de crisis<br/>Inestable]
     EIGEN -->|λ mixtos| SILLA[PUNTO DE SILLA<br/>Bifurcación<br/>Decisión crítica]
     
-    style MINIMO fill:#0f0,color:#000
-    style MAXIMO fill:#f00,color:#fff
-    style SILLA fill:#ff0,color:#000
+    style MINIMO fill:#66BB6A,color:#000
+    style MAXIMO fill:#E53935,color:#fff
+    style SILLA fill:#FFD54F,color:#000
 ```
 
 ### Divergencia y Rotacional
@@ -539,8 +539,8 @@ graph LR
     DIVPOS -.-> HELM
     ROTCERO -.-> HELM
     
-    style DIVNEG fill:#0f0,color:#000
-    style ROTCERO fill:#0f0,color:#000
+    style DIVNEG fill:#66BB6A,color:#000
+    style ROTCERO fill:#66BB6A,color:#000
 ```
 
 ### Líneas de Campo (Trayectorias)
@@ -608,8 +608,8 @@ graph TB
     E1 --> CRECE
     E2 --> DECRECE
     
-    style CD fill:#0f0,color:#000
-    style IF fill:#f00,color:#fff
+    style CD fill:#66BB6A,color:#000
+    style IF fill:#E53935,color:#fff
 ```
 
 ### Puntos de Equilibrio
@@ -628,9 +628,9 @@ flowchart TD
     E1 --> ESTABLE1[ESTABLE<br/>Atractor fuerte<br/>Meta deseada]
     E2 --> ESTABLE2[ESTABLE<br/>Realidad práctica<br/>Santificación progresiva]
     
-    style E0 fill:#f00,color:#fff
-    style E1 fill:#0f0,color:#000
-    style E2 fill:#ff0,color:#000
+    style E0 fill:#E53935,color:#fff
+    style E1 fill:#66BB6A,color:#000
+    style E2 fill:#FFD54F,color:#000
 ```
 
 ### Espacio de Fases
@@ -684,8 +684,8 @@ graph TB
     PITCH --> UNO
     UNO --> MULTIPLE
     
-    style ANTES fill:#0f0,color:#000
-    style DESPUES fill:#f00,color:#fff
+    style ANTES fill:#66BB6A,color:#000
+    style DESPUES fill:#E53935,color:#fff
 ```
 
 ### Caos Determinístico
@@ -788,7 +788,7 @@ flowchart TD
     L3 --> DES
     DES --> SUMA
     
-    style L3 fill:#0f0,color:#000
+    style L3 fill:#66BB6A,color:#000
 ```
 
 ### Producto Interno y Similitud
@@ -818,7 +818,7 @@ graph LR
     CALC --> UNO
     CALC --> MEDIO
     
-    style UNO fill:#0f0,color:#000
+    style UNO fill:#66BB6A,color:#000
 ```
 
 ### Principio Variacional
@@ -874,8 +874,8 @@ graph TB
     FOLD --> ESTABLE2
     ESTABLE2 -.->|Incrementar c| SALTO
     
-    style SALTO fill:#ff0,color:#000
-    style ESTABLE2 fill:#0f0,color:#000
+    style SALTO fill:#FFD54F,color:#000
+    style ESTABLE2 fill:#66BB6A,color:#000
 ```
 
 ### Histéresis
@@ -929,8 +929,8 @@ graph TB
     C3 --> APP
     C4 --> APP
     
-    style C2 fill:#ff0,color:#000
-    style C4 fill:#0f0,color:#000
+    style C2 fill:#FFD54F,color:#000
+    style C4 fill:#66BB6A,color:#000
 ```
 
 ---
@@ -982,9 +982,9 @@ graph LR
     AMPLI --> S2D
     AMPLI --> FASE
     
-    style AMPLI fill:#ff0,color:#000
-    style S1D fill:#0f0,color:#000
-    style S2D fill:#0f0,color:#000
+    style AMPLI fill:#FFD54F,color:#000
+    style S1D fill:#66BB6A,color:#000
+    style S2D fill:#66BB6A,color:#000
 ```
 
 ### Breather (Respirador)
@@ -1033,7 +1033,7 @@ graph TB
     CUANTIZADO --> TRANS
     TRANS --> IRREVER
     
-    style IRREVER fill:#0f0,color:#000
+    style IRREVER fill:#66BB6A,color:#000
 ```
 
 ---
@@ -1070,8 +1070,8 @@ graph TB
     LEY --> CERRADO
     LEY --> ABIERTO
     
-    style BAJO fill:#0f0,color:#000
-    style ABIERTO fill:#0f0,color:#000
+    style BAJO fill:#66BB6A,color:#000
+    style ABIERTO fill:#66BB6A,color:#000
 ```
 
 ### Energía Libre de Gibbs
@@ -1094,7 +1094,7 @@ flowchart TD
     DG -->|Sí| SPONT
     DG -->|No| NOSP
     
-    style SPONT fill:#0f0,color:#000
+    style SPONT fill:#66BB6A,color:#000
 ```
 
 ### Demonio de Maxwell
@@ -1146,7 +1146,7 @@ graph LR
     COSTO --> IMP
     IMP --> TRABAJO
     
-    style TRABAJO fill:#ff0,color:#000
+    style TRABAJO fill:#FFD54F,color:#000
 ```
 
 ---
@@ -1184,8 +1184,8 @@ graph TB
     OPTIMO --> COM
     COM --> DILEMA
     
-    style OPTIMO fill:#0f0,color:#000
-    style NASH fill:#f00,color:#fff
+    style OPTIMO fill:#66BB6A,color:#000
+    style NASH fill:#E53935,color:#fff
 ```
 
 ### Juegos Repetidos - Tit-for-Tat
@@ -1245,8 +1245,8 @@ flowchart TD
     NORMA --> SOSTENIBLE
     CASTIGO --> SOSTENIBLE
     
-    style SOSTENIBLE fill:#0f0,color:#000
-    style AGOTAMIENTO fill:#f00,color:#fff
+    style SOSTENIBLE fill:#66BB6A,color:#000
+    style AGOTAMIENTO fill:#E53935,color:#fff
 ```
 
 ---
@@ -1298,7 +1298,7 @@ graph LR
     H21 --> O
     H22 --> O
     
-    style O fill:#0f0,color:#000
+    style O fill:#66BB6A,color:#000
 ```
 
 ### LSTM para Dependencia Temporal
@@ -1338,8 +1338,8 @@ graph TB
     CELL_UPDATE --> OUTPUT
     OUTPUT --> HIDDEN_NEW
     
-    style CELL_UPDATE fill:#ff0,color:#000
-    style HIDDEN_NEW fill:#0f0,color:#000
+    style CELL_UPDATE fill:#FFD54F,color:#000
+    style HIDDEN_NEW fill:#66BB6A,color:#000
 ```
 
 ### Transformer con Attention
@@ -1402,7 +1402,7 @@ graph TB
     LOSSД --> EQUILIBRIO
     LOSSǴ --> EQUILIBRIO
     
-    style EQUILIBRIO fill:#0f0,color:#000
+    style EQUILIBRIO fill:#66BB6A,color:#000
 ```
 
 ---
@@ -1496,8 +1496,8 @@ graph TB
     ACOPLA --> SINCRO
     SINCRO --> COHERENCIA
     
-    style SINCRO fill:#0f0,color:#000
-    style COHERENCIA fill:#0f0,color:#000
+    style SINCRO fill:#66BB6A,color:#000
+    style COHERENCIA fill:#66BB6A,color:#000
 ```
 
 ---
@@ -1548,7 +1548,7 @@ graph TB
     INT --> RTOTAL
     RTOTAL --> MAX
     
-    style MAX fill:#0f0,color:#000
+    style MAX fill:#66BB6A,color:#000
 ```
 
 ### Teorema Central - 5 Condiciones
@@ -1579,8 +1579,8 @@ flowchart TD
     FALLA4 --> INFINITO
     FALLA5 --> INFINITO
     
-    style EXITO fill:#0f0,color:#000
-    style INFINITO fill:#ff0,color:#000
+    style EXITO fill:#66BB6A,color:#000
+    style INFINITO fill:#FFD54F,color:#000
 ```
 
 ### Protocolo Práctico en 7 Dimensiones
@@ -1612,7 +1612,7 @@ graph TB
     style PASO5 fill:#99ff99
     style PASO6 fill:#99ffcc
     style PASO7 fill:#99ccff
-    style FIN fill:#0f0,color:#000
+    style FIN fill:#66BB6A,color:#000
 ```
 
 ---
@@ -1639,11 +1639,11 @@ graph LR
     S --> E4
     S --> E5
     
-    style E1 fill:#0f0,color:#000
+    style E1 fill:#66BB6A,color:#000
     style E2 fill:#9f0,color:#000
-    style E3 fill:#ff0,color:#000
+    style E3 fill:#FFD54F,color:#000
     style E4 fill:#f90,color:#000
-    style E5 fill:#f00,color:#fff
+    style E5 fill:#E53935,color:#fff
 ```
 
 ---

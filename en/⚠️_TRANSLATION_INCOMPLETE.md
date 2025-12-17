@@ -10,6 +10,11 @@ The `/en/` directory currently contains:
 - ✅ `01_detection_system.txt/.md` (complete)
 - ✅ `02_immunization_system.txt/.md` (complete)
 - ✅ `03_counterattack_protocols.txt/.md` (complete)
+- ✅ `04_early_warning.txt/.md` (complete)
+- ✅ `05_recovery.txt/.md` (complete)
+- ✅ `06_spiritual_emergency.txt/.md` (complete)
+- ✅ `07_infiltration_conspiracy.txt/.md` (complete)
+- ✅ `08_complete_unified_system.txt/.md` (complete - 151 equations, 18 categories)
 - ✅ `13_armor_of_god_pure_mathematics.txt/.md` (complete)
 - ✅ README.md
 - ✅ TRANSLATION_STATUS.md
@@ -23,11 +28,11 @@ The following files exist in Spanish in `/` but have **NOT** been translated to 
 2. ~~`01_sistema_deteccion.txt` → `01_detection_system.txt`~~ **COMPLETE**
 3. ~~`02_sistema_inmunizacion.txt` → `02_immunization_system.txt`~~ **COMPLETE**
 4. ~~`03_protocolos_contraataque.txt` → `03_counterattack_protocols.txt`~~ **COMPLETE**
-5. `04_alerta_temprana.txt` → `04_early_warning.txt` (MISSING)
-6. `05_recuperacion.txt` → `05_recovery.txt` (MISSING)
-7. `06_emergencia_espiritual.txt` → `06_spiritual_emergency.txt` (MISSING)
-8. `07_infiltracion_conspiracion.txt` → `07_infiltration_conspiracy.txt` (MISSING)
-9. `08_sistema_unificado_completo.txt` → `08_complete_unified_system.txt` (MISSING)
+5. ~~`04_alerta_temprana.txt` → `04_early_warning.txt`~~ **COMPLETE**
+6. ~~`05_recuperacion.txt` → `05_recovery.txt`~~ **COMPLETE**
+7. ~~`06_emergencia_espiritual.txt` → `06_spiritual_emergency.txt`~~ **COMPLETE**
+8. ~~`07_infiltracion_conspiracion.txt` → `07_infiltration_conspiracy.txt`~~ **COMPLETE**
+9. ~~`08_sistema_unificado_completo.txt` → `08_complete_unified_system.txt`~~ **COMPLETE**
 10. `09_trojan_vector_hijacking.txt` → `09_trojan_vector_hijacking.txt` (MISSING)
 11. `10_destruccion_matriz_arconte.txt` → `10_archon_matrix_destruction.txt` (MISSING)
 12. `11_sectas_illuminati_satanistas.txt` → `11_illuminati_satanist_sects.txt` (MISSING)
@@ -39,7 +44,7 @@ The following files exist in Spanish in `/` but have **NOT** been translated to 
 According to `/WARP.md` Translation Policy:
 > **CADA** archivo `.txt` en español tiene su equivalente `.txt` en `en/` con sufijo en inglés
 
-**Current compliance**: 5/14 files (36%) - IN PROGRESS
+**Current compliance**: 9/14 files (64%) - IN PROGRESS
 
 ## Action Required
 

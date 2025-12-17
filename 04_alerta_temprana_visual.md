@@ -34,9 +34,9 @@ graph TB
     SCORE -->|0.4-0.7| AMAR[🟡 PRECAUCIÓN<br/>Vigilar]
     SCORE -->|< 0.4| VERD[🟢 MONITOREAR<br/>Normal]
     
-    style ROJO fill:#f00,color:#fff
-    style AMAR fill:#ff0,color:#000
-    style VERD fill:#0f0,color:#000
+    style ROJO fill:#E53935,color:#fff
+    style AMAR fill:#FFD54F,color:#000
+    style VERD fill:#66BB6A,color:#000
 ```
 
 ---
@@ -65,9 +65,9 @@ graph LR
     COMP --> DETECT{Gradualismo?}
     DETECT -->|Sí| ALARM[⚠️ ALERTA<br/>Manipulación gradual]
     
-    style T0 fill:#0f0,color:#000
-    style T4 fill:#f00,color:#fff
-    style ALARM fill:#f00,color:#fff
+    style T0 fill:#66BB6A,color:#000
+    style T4 fill:#E53935,color:#fff
+    style ALARM fill:#E53935,color:#fff
 ```
 
 **Pregunta Clave:** ¿Habría aceptado esto al inicio? Si NO → Gradualismo detectado
@@ -112,8 +112,8 @@ flowchart TD
     
     CHECK -->|Sí| SANTO[Posiblemente legítimo<br/>Continuar evaluando]
     
-    style ERROR fill:#f00,color:#fff
-    style SANTO fill:#0f0,color:#000
+    style ERROR fill:#E53935,color:#fff
+    style SANTO fill:#66BB6A,color:#000
 ```
 
 ---
@@ -134,7 +134,7 @@ graph TB
     
     DEC --> RES[ESTADO: PRECAUCIÓN<br/>Monitoreo intensivo<br/>Preparar evacuación]
     
-    style RES fill:#ff0,color:#000,stroke:#000,stroke-width:4px
+    style RES fill:#FFD54F,color:#000,stroke:#000,stroke-width:4px
 ```
 
 ---

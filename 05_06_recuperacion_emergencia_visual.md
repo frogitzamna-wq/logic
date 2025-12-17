@@ -27,7 +27,7 @@ graph LR
     TASA -->|Sí| SANA[✓ SANANDO<br/>Progresando]
     TASA -->|No| EST[Estancado<br/>Incrementar 𝕍ᵦ]
     
-    style SANA fill:#0f0,color:#000
+    style SANA fill:#66BB6A,color:#000
 ```
 
 **4 Fases:** Crisis (0-25%) → Desintoxicación (25-50%) → Reconstrucción (50-75%) → Consolidación (75-100%)
@@ -65,7 +65,7 @@ graph TB
     PROG -->|> 0.9| REST[✓ RESTAURADO]
     PROG -->|< 0.9| PROC[En proceso]
     
-    style REST fill:#0f0,color:#000
+    style REST fill:#66BB6A,color:#000
 ```
 
 ---
@@ -94,8 +94,8 @@ flowchart TD
     CRIT -->|Sí| INMUNE[✓ INMUNIDAD PERMANENTE<br/>𝒱 = 0, ℋ = 0]
     CRIT -->|No| VULN[Aún vulnerable]
     
-    style INMUNE fill:#0f0,color:#000
-    style VULN fill:#f00,color:#fff
+    style INMUNE fill:#66BB6A,color:#000
+    style VULN fill:#E53935,color:#fff
 ```
 
 **Condición:** 𝒱(vulnerabilidad) = 0 y ℋ(hackabilidad) = 0
@@ -170,9 +170,9 @@ graph TB
     COMP -->|Match Error| FALSO[✗ FALSO]
     COMP -->|No en DB| EVAL[? EVALUAR]
     
-    style AUT fill:#0f0,color:#000
-    style FALSO fill:#f00,color:#fff
-    style EVAL fill:#ff0,color:#000
+    style AUT fill:#66BB6A,color:#000
+    style FALSO fill:#E53935,color:#fff
+    style EVAL fill:#FFD54F,color:#000
 ```
 
 **Firma Única Cristo:**
@@ -239,7 +239,7 @@ graph TB
     AVANZ --> FINAL[ESTADO:<br/>RECUPERÁNDOSE BIEN<br/>PROTEGIDO]
     SEGURO --> FINAL
     
-    style FINAL fill:#0f0,color:#000,stroke:#000,stroke-width:4px
+    style FINAL fill:#66BB6A,color:#000,stroke:#000,stroke-width:4px
 ```
 
 ---

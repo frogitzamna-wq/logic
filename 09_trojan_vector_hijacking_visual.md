@@ -53,8 +53,8 @@ graph TB
     S3 --> MA
     S8 --> MA
     
-    style MA fill:#f00,color:#fff
-    style S8 fill:#0af,color:#000
+    style MA fill:#E53935,color:#fff
+    style S8 fill:#42A5F5,color:#000
 ```
 
 ---
@@ -156,8 +156,8 @@ graph TD
     D -->|No| H
     E -->|No| H
     
-    style G fill:#f00,color:#fff
-    style H fill:#0f0,color:#000
+    style G fill:#E53935,color:#fff
+    style H fill:#66BB6A,color:#000
 ```
 
 **Fórmula:**
@@ -235,8 +235,8 @@ graph TB
     R3 --> I
     RN --> I
     
-    style M fill:#f00,color:#fff
-    style I fill:#f00,color:#fff
+    style M fill:#E53935,color:#fff
+    style I fill:#E53935,color:#fff
 ```
 
 **Fórmula:**
@@ -269,10 +269,10 @@ graph LR
     V1 --> C[Confianza Restaurada]
     V2 --> M[Multas + Demandas]
     
-    style TH fill:#f00,color:#fff
-    style V1 fill:#0f0,color:#000
-    style V2 fill:#f00,color:#fff
-    style M fill:#f00,color:#fff
+    style TH fill:#E53935,color:#fff
+    style V1 fill:#66BB6A,color:#000
+    style V2 fill:#E53935,color:#fff
+    style M fill:#E53935,color:#fff
 ```
 
 **Fórmula:**
@@ -318,11 +318,11 @@ graph TD
     style E3 fill:#90f,color:#fff
     style E4 fill:#90f,color:#fff
     style E5 fill:#90f,color:#fff
-    style D1 fill:#0af,color:#000
-    style D2 fill:#0af,color:#000
-    style D3 fill:#0af,color:#000
-    style D4 fill:#0af,color:#000
-    style D5 fill:#0af,color:#000
+    style D1 fill:#42A5F5,color:#000
+    style D2 fill:#42A5F5,color:#000
+    style D3 fill:#42A5F5,color:#000
+    style D4 fill:#42A5F5,color:#000
+    style D5 fill:#42A5F5,color:#000
 ```
 
 ---
@@ -354,8 +354,8 @@ flowchart TD
     VE --> MATRIX[Matrix Arconte<br/>DESTRUIDA]
     VD --> MATRIX
     
-    style START fill:#ff0,color:#000
-    style MATRIX fill:#0f0,color:#000,stroke:#000,stroke-width:4px
+    style START fill:#FFD54F,color:#000
+    style MATRIX fill:#66BB6A,color:#000,stroke:#000,stroke-width:4px
 ```
 
 ---
@@ -411,8 +411,8 @@ graph TB
     M --> P
     
     style M fill:#f0f,color:#fff,stroke:#000,stroke-width:4px
-    style L fill:#0f0,color:#000
-    style P fill:#0f0,color:#000
+    style L fill:#66BB6A,color:#000
+    style P fill:#66BB6A,color:#000
 ```
 
 **Fórmula Maestra:**

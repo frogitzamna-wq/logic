@@ -43,9 +43,9 @@ graph TB
     E9 --> PR
     E10 --> RES
     
-    style IN fill:#0f0,color:#000
-    style PR fill:#0f0,color:#000
-    style RES fill:#0f0,color:#000
+    style IN fill:#66BB6A,color:#000
+    style PR fill:#66BB6A,color:#000
+    style RES fill:#66BB6A,color:#000
 ```
 
 ---
@@ -82,8 +82,8 @@ graph LR
     EVAL -->|Sí| INMUNE[INMUNIDAD ROBUSTA]
     EVAL -->|No| VULN[VULNERABLE]
     
-    style INMUNE fill:#0f0,color:#000
-    style VULN fill:#f00,color:#fff
+    style INMUNE fill:#66BB6A,color:#000
+    style VULN fill:#E53935,color:#fff
 ```
 
 ### Espacio 3D de Inmunidad
@@ -102,7 +102,7 @@ graph TD
     
     OPT --> TARGET["Objetivo:<br/>|ℑ⃗| → máximo<br/>Balance D,E,C"]
     
-    style TARGET fill:#0f0,color:#000
+    style TARGET fill:#66BB6A,color:#000
 ```
 
 ---
@@ -141,8 +141,8 @@ flowchart TD
     CHECK -->|Sí| ANCLADO[ANCLAJE SÓLIDO]
     CHECK -->|No| DERIVA[DERIVA ESPIRITUAL]
     
-    style ANCLADO fill:#0f0,color:#000
-    style DERIVA fill:#f00,color:#fff
+    style ANCLADO fill:#66BB6A,color:#000
+    style DERIVA fill:#E53935,color:#fff
 ```
 
 ---
@@ -187,9 +187,9 @@ graph TB
     COMBO -->|2/3| CAUT[CAUTELA<br/>Investigar más]
     COMBO -->|≤1/3| REJECT[RECHAZADO<br/>Descartar]
     
-    style VERIFY fill:#0f0,color:#000
-    style CAUT fill:#ff0,color:#000
-    style REJECT fill:#f00,color:#fff
+    style VERIFY fill:#66BB6A,color:#000
+    style CAUT fill:#FFD54F,color:#000
+    style REJECT fill:#E53935,color:#fff
 ```
 
 ---
@@ -287,8 +287,8 @@ graph LR
     EVAL -->|Sí| RES[RESISTENTE<br/>No manipulable]
     EVAL -->|No| VULN[VULNERABLE<br/>En riesgo]
     
-    style RES fill:#0f0,color:#000
-    style VULN fill:#f00,color:#fff
+    style RES fill:#66BB6A,color:#000
+    style VULN fill:#E53935,color:#fff
 ```
 
 ### Factores de Resistencia
@@ -334,7 +334,7 @@ graph TB
     G2 --> STATUS
     G3 --> STATUS
     
-    style STATUS fill:#0f0,color:#000,stroke:#000,stroke-width:4px
+    style STATUS fill:#66BB6A,color:#000,stroke:#000,stroke-width:4px
 ```
 
 ---

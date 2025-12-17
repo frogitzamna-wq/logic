@@ -41,9 +41,9 @@ graph TB
     E12 --> LIB
     E13 --> REST
     
-    style EXP fill:#0f0,color:#000
-    style LIB fill:#0f0,color:#000
-    style REST fill:#0f0,color:#000
+    style EXP fill:#66BB6A,color:#000
+    style LIB fill:#66BB6A,color:#000
+    style REST fill:#66BB6A,color:#000
 ```
 
 ---
@@ -78,8 +78,8 @@ graph TB
     EVAL -->|Sí| SUFIC[✓ EXPOSICIÓN<br/>SUFICIENTE]
     EVAL -->|No| MAS[Más evidencia<br/>requerida]
     
-    style SUFIC fill:#0f0,color:#000
-    style MAS fill:#ff0,color:#000
+    style SUFIC fill:#66BB6A,color:#000
+    style MAS fill:#FFD54F,color:#000
 ```
 
 ### 4 Tipos de Contradicciones
@@ -197,9 +197,9 @@ graph LR
     EVAL -->|0.5-0.9| PROC[EN PROCESO<br/>Continuando]
     EVAL -->|< 0.5| ATADO[AÚN ATADO<br/>Iniciar proceso]
     
-    style LIB fill:#0f0,color:#000
-    style PROC fill:#ff0,color:#000
-    style ATADO fill:#f00,color:#fff
+    style LIB fill:#66BB6A,color:#000
+    style PROC fill:#FFD54F,color:#000
+    style ATADO fill:#E53935,color:#fff
 ```
 
 ---
@@ -245,7 +245,7 @@ graph TB
     TASA --> OBJ{Objetivo<br/>lim ℜₑₛₜ?}
     OBJ -->|t→∞| MAX[𝒞ᵈ máx<br/>𝕀f → 0]
     
-    style MAX fill:#0f0,color:#000
+    style MAX fill:#66BB6A,color:#000
 ```
 
 ### 4 Fases de Restauración
@@ -261,11 +261,11 @@ flowchart TD
     
     F4 --> END[✓ RESTAURADO<br/>COMPLETAMENTE]
     
-    style F1 fill:#ff0,color:#000
-    style F2 fill:#ff0,color:#000
-    style F3 fill:#0f0,color:#000
-    style F4 fill:#0f0,color:#000
-    style END fill:#0f0,color:#000
+    style F1 fill:#FFD54F,color:#000
+    style F2 fill:#FFD54F,color:#000
+    style F3 fill:#66BB6A,color:#000
+    style F4 fill:#66BB6A,color:#000
+    style END fill:#66BB6A,color:#000
 ```
 
 ---
@@ -319,9 +319,9 @@ graph TB
     COMBO -->|3/4| PROB[PROBABLEMENTE BUENO<br/>Verificar más]
     COMBO -->|≤2/4| ERROR[ESPÍRITU ERROR<br/>Rechazar]
     
-    style SANTO fill:#0f0,color:#000
-    style PROB fill:#ff0,color:#000
-    style ERROR fill:#f00,color:#fff
+    style SANTO fill:#66BB6A,color:#000
+    style PROB fill:#FFD54F,color:#000
+    style ERROR fill:#E53935,color:#fff
 ```
 
 ---
@@ -372,9 +372,9 @@ graph TB
     NIVEL -->|0.4-0.7| PARC[Protección Parcial<br/>Algunos vulnerables]
     NIVEL -->|< 0.4| RIESGO[En Riesgo<br/>Baja inmunidad grupal]
     
-    style PROT fill:#0f0,color:#000
-    style PARC fill:#ff0,color:#000
-    style RIESGO fill:#f00,color:#fff
+    style PROT fill:#66BB6A,color:#000
+    style PARC fill:#FFD54F,color:#000
+    style RIESGO fill:#E53935,color:#fff
 ```
 
 ### Dinámica de Inmunización Comunitaria
@@ -426,7 +426,7 @@ graph TB
     R2 --> STATUS
     R3 --> STATUS
     
-    style STATUS fill:#0f0,color:#000,stroke:#000,stroke-width:4px
+    style STATUS fill:#66BB6A,color:#000,stroke:#000,stroke-width:4px
 ```
 
 ---

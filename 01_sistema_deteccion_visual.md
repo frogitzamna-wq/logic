@@ -45,9 +45,9 @@ graph TB
     E4 --> R
     E5 --> V
     
-    style A fill:#f00,color:#fff
-    style V fill:#0f0,color:#000
-    style R fill:#f00,color:#fff
+    style A fill:#E53935,color:#fff
+    style V fill:#66BB6A,color:#000
+    style R fill:#E53935,color:#fff
 ```
 
 ---
@@ -116,8 +116,8 @@ graph LR
     ALERTA -->|Sí| FALSO[FALSIFICACIÓN<br/>DETECTADA]
     ALERTA -->|No| OK[Continuar<br/>Monitoreo]
     
-    style FALSO fill:#f00,color:#fff
-    style OK fill:#0f0,color:#000
+    style FALSO fill:#E53935,color:#fff
+    style OK fill:#66BB6A,color:#000
 ```
 
 ### Divergencia en el Tiempo
@@ -140,8 +140,8 @@ graph TD
     DEC -->|Sí| CONF[FALSEDAD<br/>CONFIRMADA]
     DEC -->|No| CONT[Continuar<br/>Evaluación]
     
-    style CONF fill:#f00,color:#fff
-    style CONT fill:#ff0,color:#000
+    style CONF fill:#E53935,color:#fff
+    style CONT fill:#FFD54F,color:#000
 ```
 
 ---
@@ -211,8 +211,8 @@ graph TB
     UMBRAL -->|Sí| AUT[AUTÉNTICO<br/>Candidato]
     UMBRAL -->|No| FALSO[FALSO<br/>Rechazado]
     
-    style AUT fill:#0f0,color:#000
-    style FALSO fill:#f00,color:#fff
+    style AUT fill:#66BB6A,color:#000
+    style FALSO fill:#E53935,color:#fff
 ```
 
 ---
@@ -292,9 +292,9 @@ graph TB
     EVAL -->|Medio| MED[Precaución<br/>0.3 - 0.6]
     EVAL -->|Alto| ALTO[Hipócrita<br/>0.6 - 1.0]
     
-    style BAJO fill:#0f0,color:#000
-    style MED fill:#ff0,color:#000
-    style ALTO fill:#f00,color:#fff
+    style BAJO fill:#66BB6A,color:#000
+    style MED fill:#FFD54F,color:#000
+    style ALTO fill:#E53935,color:#fff
 ```
 
 ---
@@ -341,8 +341,8 @@ flowchart TD
     AND -->|Sí| ES[ESPÍRITU SANTO<br/>o Legítimo]
     OR -->|Sí| EE[ESPÍRITU DE ERROR<br/>Rechazar]
     
-    style ES fill:#0f0,color:#000
-    style EE fill:#f00,color:#fff
+    style ES fill:#66BB6A,color:#000
+    style EE fill:#E53935,color:#fff
 ```
 
 ### Veredicto por Combinación
@@ -365,9 +365,9 @@ graph TB
     R2 --> A2
     R3 --> A3
     
-    style R1 fill:#0f0,color:#000
-    style R2 fill:#ff0,color:#000
-    style R3 fill:#f00,color:#fff
+    style R1 fill:#66BB6A,color:#000
+    style R2 fill:#FFD54F,color:#000
+    style R3 fill:#E53935,color:#fff
 ```
 
 ---
@@ -441,9 +441,9 @@ graph LR
     DEC -->|0.3-0.6| DUD[DUDOSA]
     DEC -->|< 0.3| ILEG[ILEGÍTIMA]
     
-    style LEG fill:#0f0,color:#000
-    style DUD fill:#ff0,color:#000
-    style ILEG fill:#f00,color:#fff
+    style LEG fill:#66BB6A,color:#000
+    style DUD fill:#FFD54F,color:#000
+    style ILEG fill:#E53935,color:#fff
 ```
 
 ---
@@ -474,7 +474,7 @@ graph TB
     R3 --> VERDICT
     R5 --> VERDICT
     
-    style VERDICT fill:#f00,color:#fff,stroke:#000,stroke-width:4px
+    style VERDICT fill:#E53935,color:#fff,stroke:#000,stroke-width:4px
 ```
 
 ---
